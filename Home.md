@@ -27,8 +27,10 @@ lofty future goals for the translator:
 3. a GUI.
 4. Expand to non-Carnatic music?
 
+### tl;dr
+This is a collection of Carnatic (South Indian) musical scales expressed as frequency ratios in .scl (Scala music software) format.
 
-Ultimate goal is to translate more ragas into .scl format and interval notation, and to provide them all in one (or more) bundle(s).
+Ultimate goal is to translate the ragas into into .scl format and interval notation, and to provide them all in one (or more) bundle(s).
 The idea for this project came from modular sequencers like the Mutable Instruments Yarns, Expert Sleepers Disting, and other devices which use .scl format to sequence scales. 
 I wanted to be able to use a wider variety of Carnatic scales to control resonators and generate patterns.
 melakarta-ragas was done first because its ragas have a very simply and consistent format, and the falling pattern is the same as the rising pattern.
