@@ -1,6 +1,7 @@
-### melakarta-ragas is currently still under development.
+### melakarta-ragas is under active development
 
 This means that the files will likely change substantially in the future.
+They are, however, in working order.
 Possible upcoming changes include:
 
 1. ???
