@@ -1,16 +1,12 @@
 ### melakarta-ragas is under active development
 
 This means that the files will likely change substantially in the future.
-They are, however, in working order.
-Possible upcoming changes include:
-
-1. ???
-
-Depends on how the testing of the files goes.
+They are currently are in working order.
 
 ### translation script
 
-The script is currently ~~very limited.~~ much more extensive and functional. It compiled this library from a wikipedia article in a couple minutes. If you want something to convert Carnatic shruti to .scl files as interval ratios, it might be your only option.
+The script is currently ~~very limited.~~ under more extensive development as an entirely separate project. Check out my [scl-writer](https://github.com/alliums/scl-writer).
+ It compiled this library from a wikipedia article in a couple minutes. If you want something to convert Carnatic shruti to .scl files as interval ratios, it might be your only option.
 
 Ultimate goal is to translate many more ragas into into .scl format and interval notation, and to provide them all in one (or more) bundle(s).
 
