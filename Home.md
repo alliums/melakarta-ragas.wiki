@@ -1,6 +1,6 @@
 ### melakarta-ragas 
 
-This repocontains all 72 of the Melakarta Ragas of Carnatic music in .scl (Scala free software) format. Each scale contains 7 steps. Each file represents each step as an interval ratio. 3/2 being a perfect fifth, 2/1 being the note exactly 1 octave, 1200.00 cents above the tonic.
+This repo contains all 72 of the Melakarta Ragas of Carnatic music in .scl (Scala free software) format. Each scale contains 7 steps. Each file represents each step as an interval ratio. 3/2 being a perfect fifth, 2/1 being the note exactly 1 octave, 1200.00 cents above the tonic.
 
 ### melakarta-ragas is under active development
 
