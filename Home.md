@@ -43,7 +43,7 @@ https://en.wikipedia.org/wiki/Melakarta
 The intention of this project is twofold.
 
 1. To advance and proliferate the study of Carnatic music by converting some of the essential building blocks of the harmonic framework of the system to a format that can be easily utilized in synthesis and sequencing.
-2. To create a lightweight script that anyone can use to convert written music from Carnatic swaras to the universal, mathematically impartial system of interval notation.
+2. To create a lightweight script that anyone can use to convert written music from Carnatic swaras to the universal, impartial, concise system of interval notation.
 
 ***
 
